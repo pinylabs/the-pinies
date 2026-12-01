@@ -204,6 +204,18 @@
 							"children": [
 								{
 									"_type": "span",
+									"text": "Your Innie stands in for you: give it what it needs, and it sees the job through.",
+									"_key": "a15"
+								}
+							],
+							"_key": "a14"
+						},
+						{
+							"_type": "block",
+							"style": "normal",
+							"children": [
+								{
+									"_type": "span",
 									"text": "Lee checks it: every page measured on a phone before it is public.",
 									"_key": "a9"
 								}
@@ -221,18 +233,6 @@
 								}
 							],
 							"_key": "a10"
-						},
-						{
-							"_type": "block",
-							"style": "normal",
-							"children": [
-								{
-									"_type": "span",
-									"text": "Your Innie stands in for you: give it what it needs, and it sees the job through.",
-									"_key": "a15"
-								}
-							],
-							"_key": "a14"
 						},
 						{
 							"_type": "block",
