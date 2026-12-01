@@ -180,7 +180,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"text": "Sam draws it: the look, from your brief, on phone and desktop.",
+									"text": "Sara draws it: the look, from your brief, on phone and desktop.",
 									"_key": "a5"
 								}
 							],
@@ -192,7 +192,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"text": "Ana and Kai build it, on EmDash, with the content in the seed.",
+									"text": "Kai builds it, on EmDash, with the content in the seed.",
 									"_key": "a7"
 								}
 							],
@@ -216,11 +216,23 @@
 							"children": [
 								{
 									"_type": "span",
-									"text": "Ren reviews it, and writes down what a person did by hand.",
+									"text": "Mia reviews it, and writes down what a person did by hand.",
 									"_key": "a11"
 								}
 							],
 							"_key": "a10"
+						},
+						{
+							"_type": "block",
+							"style": "normal",
+							"children": [
+								{
+									"_type": "span",
+									"text": "Your Innie stands in for you: give it what it needs, and it sees the job through.",
+									"_key": "a15"
+								}
+							],
+							"_key": "a14"
 						},
 						{
 							"_type": "block",
@@ -345,7 +357,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"text": "Sam drew the look from the brief, on phone and desktop. Ana and Kai built it on EmDash, with the walks in the seed. Lee measured every page on a phone before it was public. Ren reviewed it and wrote down what a person did by hand.",
+									"text": "Sara drew the look from the brief, on phone and desktop. Kai built it on EmDash, with the walks in the seed. Lee measured every page on a phone before it was public. Mia reviewed it and wrote down what a person did by hand. Your Innie stood in for the person and saw the job through.",
 									"_key": "s9"
 								}
 							],
@@ -477,7 +489,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"text": "Sam drew the look from the brief, on phone and desktop. Ana and Kai built it on EmDash, with the methods in the seed. Lee measured every page on a phone before it was public. Ren reviewed it and wrote down what a person did by hand.",
+									"text": "Sara drew the look from the brief, on phone and desktop. Kai built it on EmDash, with the methods in the seed. Lee measured every page on a phone before it was public. Mia reviewed it and wrote down what a person did by hand. Your Innie stood in for the person and saw the job through.",
 									"_key": "b9"
 								}
 							],

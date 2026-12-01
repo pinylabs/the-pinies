@@ -24,6 +24,12 @@ The site uses no stock photos or video:
 - No photos: an illustration drawn in the page, and the Pinies' faces.
 - The work's pictures are each site's own preview, kept in its own repository as `.piny/preview.webp`: [Saltwater](https://github.com/pinylabs/saltwater) and [Brew Guide](https://github.com/pinylabs/brew-guide). The seed brings each into the site's media library from there, so an editor can replace it in the admin or in place.
 
+## The Pinies
+
+The site is the studio of the five Pinies, each with one job: Sara the Designer, with the pencil, draws the look; Kai the Developer, with the laptop, builds it; Lee, with the magnifying glass, checks it; Mia the Reviewer, with the lightbulb, reviews it; and Your Innie, with the golden key, stands in for the person. The home's hero lines them up in that order with Your Innie, a little larger, in the middle, each wearing its name, and its "How we work" tiles give each one's job. `src/components/PinyFace.astro` draws one of them by name and `src/components/PiniesFaces.astro` the row of all five.
+
+Every footer shows that row beside "Made by the Pinies in Piny Studio, on EmDash.", which links Piny Studio with its mark and [EmDash](https://emdashcms.com/) with EmDash's mark (`src/components/EmDashMark.astro`, the `LogoIcon` of `@emdash-cms/admin` 1.4.0, MIT, Copyright 2026 Cloudflare Inc.).
+
 ## Licence
 
 MIT. Built on EmDash's `portfolio-cloudflare` template, MIT, Copyright 2026 Cloudflare Inc.; its notice is kept in [LICENSE](LICENSE). Made by the Pinies in [Piny](https://piny.studio/home/). The Piny Studio mark in `public/brand` is Piny's and is not covered by this template's MIT licence.

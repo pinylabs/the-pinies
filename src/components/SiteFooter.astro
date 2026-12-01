@@ -2,6 +2,8 @@
 // The footer every page shares, the home included: the hills, the site's mark and tagline, the theme switcher, and
 // the line that says who made the site. Its styles are in src/styles/global.css, which every page loads.
 import { getSiteSettingsWithCacheHint } from "emdash";
+import EmDashMark from "./EmDashMark.astro";
+import PiniesFaces from "./PiniesFaces.astro";
 
 const settingsResult = await getSiteSettingsWithCacheHint();
 const settings = settingsResult.data;
@@ -80,23 +82,28 @@ const siteLogo = settings?.logo?.url ? settings.logo : null;
 						aria-label="System theme">System</button
 					>
 				</div>
-				<p class="text-sm font-semibold opacity-85">
-					Made by the Pinies in <a
-						href="https://piny.studio/home/"
-						class="underline underline-offset-3 focus-visible:outline-neutral-50 dark:focus-visible:outline-neutral-100"
-						><img
-							class="me-1.5 inline-block size-5 align-middle"
-							src="/brand/piny-studio-mark.png"
-							width="20"
-							height="20"
-							alt=""
-						/><span class="font-bold">Piny Studio</span></a
-					>, on <a
-						href="https://emdashcms.com"
-						class="underline underline-offset-3 focus-visible:outline-neutral-50 dark:focus-visible:outline-neutral-100"
-						>EmDash</a
-					>
-				</p>
+				<div class="flex items-end gap-3 max-md:flex-col max-md:items-start">
+					<PiniesFaces size={40} id="footer-pinies" />
+					<p class="text-sm font-semibold opacity-85">
+						Made by the Pinies in <a
+							href="https://piny.studio/home/"
+							class="underline underline-offset-3 focus-visible:outline-neutral-50 dark:focus-visible:outline-neutral-100"
+							><img
+								class="me-1.5 inline-block size-5 align-middle"
+								src="/brand/piny-studio-mark.png"
+								width="20"
+								height="20"
+								alt=""
+							/><span class="font-bold">Piny Studio</span></a
+						>, on <a
+							href="https://emdashcms.com/"
+							class="whitespace-nowrap underline underline-offset-3 focus-visible:outline-neutral-50 dark:focus-visible:outline-neutral-100"
+							><EmDashMark class="me-1.5 inline-block size-5 align-middle" id="footer-emdash" /><span class="font-bold"
+								>EmDash</span
+							></a
+						>.
+					</p>
+				</div>
 			</div>
 		</div>
 	</div>

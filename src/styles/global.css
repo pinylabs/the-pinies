@@ -476,6 +476,7 @@
 			bottom: 70px;
 			z-index: 2;
 			display: flex;
+			align-items: flex-end;
 			gap: 14px;
 		}
 
@@ -580,7 +581,7 @@
 		height: 120px;
 
 		& small {
-			@apply absolute -bottom-6 left-1/2 -translate-x-1/2 rounded-pill bg-white px-2.25 py-0.5 text-xs font-bold text-neutral-900 dark:bg-neutral-800 dark:text-neutral-100;
+			@apply absolute -bottom-6 left-1/2 -translate-x-1/2 rounded-pill bg-white px-2.25 py-0.5 text-xs font-bold whitespace-nowrap text-neutral-900 dark:bg-neutral-800 dark:text-neutral-100;
 		}
 
 		@variant max-md {
@@ -593,7 +594,19 @@
 		}
 	}
 
-	/* The Pinies' entrances, the public site's four, played once when their row comes into view. */
+	/* Your Innie stands in the middle of the hero's row, 1.12 times the others. */
+	.pinies .face.innie {
+		width: 134px;
+		height: 134px;
+
+		@variant max-md {
+			width: 76px;
+			height: 76px;
+		}
+	}
+
+	/* The Pinies' entrances, the public site's four, played once when a row that has them (`data-entrance-row`) comes
+	   into view. A row without them, as in the footer, simply stands there. */
 	.pinies[data-entrance] .face {
 		animation-duration: 0.9s;
 		animation-fill-mode: both;
@@ -625,7 +638,7 @@
 		animation-fill-mode: both, none;
 	}
 
-	.pinies:not([data-entrance]):not([data-shown]) .face {
+	.pinies[data-entrance-row]:not([data-entrance]):not([data-shown]) .face {
 		opacity: 0;
 	}
 
