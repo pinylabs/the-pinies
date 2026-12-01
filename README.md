@@ -4,6 +4,8 @@
 
 An illustrated EmDash portfolio: a studio's team, its work as ticket stubs, and each piece's record.
 
+The work's records and the About page are EmDash content, seeded from `seed/seed.json` and edited in the admin or, with EmDash's Edit mode turned on, in place on the page itself: a record's title, client, year, summary, picture and story, and the About page's title and text. The preview home, the Contact page, the Work page's heading and the About page's side panel are still written in the pages, so Edit mode does not reach them.
+
 ## Start it
 
 - **In Piny:** pick it in the Templates tab.
@@ -17,10 +19,10 @@ Astro with Tailwind CSS 4. Every colour, face, size, corner and width is a token
 
 ## Photos and video
 
-They are linked from their sources and never copied into this repository:
+The site uses no stock photos or video:
 
 - No photos: an illustration drawn in the page, and the Pinies' faces.
-- The work's pictures are each site's own preview, from its repository: [Saltwater](https://github.com/pinylabs/saltwater) and [Brew Guide](https://github.com/pinylabs/brew-guide).
+- The work's pictures are each site's own preview, kept in its own repository as `.piny/preview.webp`: [Saltwater](https://github.com/pinylabs/saltwater) and [Brew Guide](https://github.com/pinylabs/brew-guide). The seed brings each into the site's media library from there, so an editor can replace it in the admin or in place.
 
 ## Licence
 
