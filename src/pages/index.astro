@@ -18,6 +18,13 @@ const team = ["Sara", "Kai", "Your Innie", "Lee", "Mia"] as const;
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Pinies — a studio that makes real sites</title>
+<meta name="description" content="A studio's work, each piece with its brief and the record of who made it">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Pinies — a studio that makes real sites">
+<meta property="og:description" content="A studio's work, each piece with its brief and the record of who made it">
+<meta property="og:image" content={new URL("/share.jpg", Astro.url).href}>
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href={new URL("/", Astro.url).href}>
 <Font cssVariable="--font-fredoka" preload={[{ style: "normal" }]} />
 <Font cssVariable="--font-nunito" />
 <ThemePreflight />
