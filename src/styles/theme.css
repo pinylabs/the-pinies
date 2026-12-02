@@ -75,8 +75,8 @@
 	--color-neutral: #17131f;
 
 	/* Faces */
-	--font-sans: "Nunito", system-ui, sans-serif;
-	--font-display: "Fredoka", system-ui, sans-serif;
+	--font-sans: var(--font-nunito);
+	--font-display: var(--font-fredoka);
 
 	/* Type scale. A size without its own line height takes its parent's. */
 	--text-*: initial;
