@@ -1,10 +1,16 @@
-# The Pinies' studio
+# The Pinies
 
 > **Preview: the full template is being built by the Pinies.** This repository is a small working EmDash site: its home page is the accepted design, and the rest is EmDash's own `portfolio-cloudflare` template. The Pinies' real build lands here later.
 
 An illustrated EmDash portfolio: a studio's team, its work as ticket stubs, and each piece's record.
 
 The work's records and the About page are EmDash content, seeded from `seed/seed.json` and edited in the admin or, with EmDash's Edit mode turned on, in place on the page itself: a record's title, client, year, summary, picture and story, and the About page's title and text. The preview home, the Contact page, the Work page's heading and the About page's side panel are still written in the pages, so Edit mode does not reach them.
+
+![The Pinies' home page](.piny/preview.webp)
+
+## Demo
+
+The live demo: [the-pinies.piny.cloud](https://the-pinies.piny.cloud/).
 
 ## Start it
 
