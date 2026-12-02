@@ -34,6 +34,7 @@ const team = ["Sara", "Kai", "Your Innie", "Lee", "Mia"] as const;
   <a class="mark" href="/">the pinies<i>.</i></a>
   <nav class="flex items-center gap-7 text-sm font-semibold"><a class="max-md:hidden" href="/work/">Work</a><a class="max-md:hidden" href="#how-we-work">How we work</a><a class="max-md:hidden" href="/about/">The team</a><a class="pill pill-dark" href="/contact/">Work with us in Piny</a></nav>
 </div></header>
+<main>
 <section class="scene">
   <div class="sun"></div><div class="cloud c1"></div><div class="cloud c2"></div>
   <svg class="hills far" viewBox="0 0 1440 320" preserveAspectRatio="none"><path d="M0 200 C200 120 380 150 560 190 S900 90 1100 150 S1340 210 1440 170 V320 H0Z" class="fill-secondary-200 dark:fill-secondary-800"/></svg>
@@ -46,7 +47,6 @@ const team = ["Sara", "Kai", "Your Innie", "Lee", "Mia"] as const;
   <div class="pinies" data-play="walk" data-entrance-row>{team.map((name) => <span class:list={["face", name === "Your Innie" && "innie"]}><PinyFace name={name} /><small>{name}</small></span>)}</div>
   <div class="bubble">We made these!</div>
 </section>
-<main>
   <section class="pt-24 pb-16 max-md:pt-14 max-md:pb-10"><div class={wrap}>
     <div class="mb-9 flex items-end justify-between gap-10 max-md:flex-col max-md:items-start max-md:gap-3"><h2 class="reveal text-title tracking-tight max-md:text-title-sm">The work</h2><p class="reveal max-w-intro text-intro leading-normal text-neutral-500 dark:text-neutral-300">Real sites in production, on EmDash, kept up by people. Open one to see its record.</p></div>
     <div class="grid grid-cols-2 gap-7 max-md:grid-cols-1">
