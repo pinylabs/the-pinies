@@ -19,6 +19,22 @@ The live demo: [the-pinies.piny.cloud](https://the-pinies.piny.cloud/).
 
 It needs Node 22 or later and pnpm. On Cloudflare it uses a D1 database (`DB`) and an R2 bucket (`MEDIA`), as EmDash's Cloudflare templates do.
 
+## Build and deploy it
+
+It runs on Cloudflare Workers and keeps its content in Cloudflare's services, named in `wrangler.jsonc`: a D1 database (`DB`) and an R2 bucket for media (`MEDIA`). To put it on your own Cloudflare account:
+
+1. Sign in with Wrangler: `pnpm exec wrangler login`.
+2. Make the database and the bucket, and put the database's id that Wrangler prints into `wrangler.jsonc`, as its `database_id`:
+
+   ```sh
+   pnpm exec wrangler d1 create the-pinies
+   pnpm exec wrangler r2 bucket create the-pinies-media
+   ```
+
+3. Build and deploy: `pnpm run deploy`, which runs `astro build` and then `wrangler deploy`.
+
+Then open `/_emdash/admin` on the deployed site to set it up. Cloudflare's [Astro guide](https://developers.cloudflare.com/workers/framework-guides/web-apps/astro/) and Wrangler's [commands](https://developers.cloudflare.com/workers/wrangler/commands/) say more.
+
 ## Its look
 
 Astro with Tailwind CSS 4. Every colour, face, size, corner and width is a token in `src/styles/theme.css`, the one file to edit to retheme the site; `src/styles/global.css` holds the dark variant, which follows the footer's theme switcher and otherwise the system, and the few shared patterns. Motion is mild and stops under reduced motion.
