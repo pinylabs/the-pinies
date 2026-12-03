@@ -112,7 +112,7 @@ const siteLogo = settings?.logo?.url ? settings.logo : null;
 <script>
 	// Theme switcher: .light or .dark on <html> pins the dark: variant; "system" removes both.
 	const THEME_REGEX = /theme=([^;]+)/;
-	const themeBtns = document.querySelectorAll<HTMLButtonElement>(".theme-btn");
+	const themeBtns = () => document.querySelectorAll<HTMLButtonElement>(".theme-btn");
 	const root = document.documentElement;
 
 	function setTheme(theme: string) {
@@ -132,7 +132,7 @@ const siteLogo = settings?.logo?.url ? settings.logo : null;
 	}
 
 	function updateActiveBtn(theme: string) {
-		themeBtns.forEach((btn) => {
+		themeBtns().forEach((btn) => {
 			btn.setAttribute("aria-pressed", String(btn.dataset.theme === theme));
 		});
 	}
@@ -142,13 +142,13 @@ const siteLogo = settings?.logo?.url ? settings.logo : null;
 		return match ? match[1] : "system";
 	}
 
-	// Initialize - apply stored theme on load
-	const storedTheme = getStoredTheme();
-	setTheme(storedTheme);
-
-	themeBtns.forEach((btn) => {
-		btn.addEventListener("click", () => {
-			setTheme(btn.dataset.theme || "system");
+	// On each page: apply the stored theme and bind its buttons.
+	document.addEventListener("astro:page-load", () => {
+		setTheme(getStoredTheme());
+		themeBtns().forEach((btn) => {
+			btn.addEventListener("click", () => {
+				setTheme(btn.dataset.theme || "system");
+			});
 		});
 	});
 </script>
